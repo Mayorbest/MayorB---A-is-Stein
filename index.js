@@ -1,4 +1,3 @@
-
 const canvas = document.getElementById('smokeCanvas');
 const ctx = canvas.getContext('2d');
 const introContainer = document.getElementById('introContainer');
